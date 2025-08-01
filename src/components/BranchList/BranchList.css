@@ -1,0 +1,80 @@
+.search {
+  border: none;
+}
+
+h4 {
+  color: rgb(2, 123, 163);
+}
+
+.addbranch-button {
+  width: 15px;
+  height: 20px;
+  border-radius: 7px;
+}
+
+.card {
+  width: 80%;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+.table-responsive table {
+  min-width: 1500px;
+  border-collapse: collapse;
+  height: 100%;
+}
+
+.table-responsive::-webkit-scrollbar {
+  height: 8px;
+}
+
+.table-responsive th {
+  color: rgb(19, 168, 218);
+  font-weight: 600;
+  background-color: rgb(238, 238, 238);
+}
+
+.table-responsive td {
+  font-weight: 300;
+  font-size: 16px;
+}
+
+.no-record {
+  font-size: 20px;
+  font-style: italic;
+}
+
+.action-btn {
+  border: none;
+  opacity: 0.5;
+}
+
+.success {
+  color: rgb(138, 251, 138);
+  border: 1px solid rgb(138, 251, 138);
+}
+
+.danger {
+  color: rgb(255, 137, 137);
+  border: 1px solid rgb(255, 137, 137);
+}
+
+#branchTable td {
+  border-left: none;
+  border-right: none;
+}
+
+.rows td {
+  border-bottom: none;
+}
+
+.rows .rowsCount {
+  font-weight: 300;
+  font-size: 18px;
+}

@@ -1,0 +1,42 @@
+.container {
+  border: 1px solid rgb(238, 238, 238);
+  margin-top: 20px;
+  border-radius: 5px;
+  color: rgb(96, 95, 95);
+}
+
+.submit {
+  width: 120px;
+  height: 50px;
+  background-color: #26c6f9;
+  border: #26c6f9;
+  transition: 0.3s;
+  font-weight: 600;
+  color: white;
+  font-size: 20px;
+}
+
+.submit:hover {
+  background-color: rgb(19, 168, 218);
+  transition: 0.3s;
+  color: white;
+}
+
+.discard {
+  width: 120px;
+  height: 50px;
+  background-color: white;
+  border: 1px solid #26c6f9;
+  transition: 0.3s;
+  font-weight: 400;
+  color: #26c6f9;
+  font-size: 20px;
+}
+
+.discard:hover {
+  background-color: #c3eaf8;
+
+  color: #26c6f9;
+  border: 1px solid #26c6f9;
+  font-weight: bold;
+}
